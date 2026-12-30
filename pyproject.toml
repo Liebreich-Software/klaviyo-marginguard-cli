@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "klaviyo-marginguard-cli"
+version = "1.0.0"
+description = "Read-only Klaviyo Email Plan tier-drop waste estimator & Apple MPP open-only auditor (stdlib only, zero persistence)."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+marginguard-cli = "marginguard_cli.cli:main"
+
+[project.urls]
+Homepage = "https://liebreichsoftware.com/tools/klaviyo-marginguard/"
+Repository = "https://github.com/Liebreich-Software/klaviyo-marginguard-cli"
