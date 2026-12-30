@@ -3,7 +3,7 @@
 Free, **Apache-2.0**, zero-dependency Python CLI for estimating **Klaviyo Email Plan tier-drop savings** and flagging **Apple Mail Privacy Protection (MPP) open-only ghost profiles** — read-only, strictly in RAM, **zero emails stored or printed**.
 
 > Looking for the live hosted zero-persistence Klaviyo API audit, 48h pre-billing auto-suppression scheduler, HMAC Undo bundles, and Agency White-Label PDF Savings Receipts?
-> Launch **[MarginGuard for Klaviyo](https://liebreichsoftware.com/tools/klaviyo-marginguard/)** (free instant waste audit, `$29/mo` Brand Solo, `$79/mo` Agency Pro).
+> Launch **[MarginGuard for Klaviyo](https://liebreichsoftware.com/tools/klaviyo-marginguard/)** (free instant waste audit, `€29/mo` Brand Solo, `€79/mo` Agency Pro).
 
 ---
 
